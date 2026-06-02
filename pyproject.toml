@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reins"
+version = "0.1.0"
+description = "Keep humans holding the reins: an agent framework where the AI proposes, explains, and waits for a human to decide."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jazzelle Bustos", email = "bustosjazzelle@gmail.com" }]
+keywords = ["ai", "agents", "human-in-the-loop", "open-source", "human-in-command"]
+dependencies = []   # core is standard library only, on purpose
+
+[project.urls]
+Homepage = "https://github.com/thehotpath/reins"
+Manifesto = "https://github.com/thehotpath/reins/blob/main/docs/manifesto.md"
+
+[tool.setuptools]
+packages = ["reins"]
